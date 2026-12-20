@@ -8,7 +8,7 @@ This notebook processes over a century of Olympic athlete and event records to c
 
 ## Datasets
 
-The notebook uses two CSV files (not included in the repository):
+The notebook uses two CSV files :
 
 - **`athlete_events.csv`**: Contains 271,116 rows and 15 columns detailing individual athlete appearances (`ID`, `Name`, `Sex`, `Age`, `Height`, `Weight`, `Team`, `NOC`, `Games`, `Year`, `Season`, `City`, `Sport`, `Event`, `Medal`).
 - **`noc_regions.csv`**: Maps National Olympic Committee (`NOC`) three-letter codes to country/region names (`region`, `notes`).
