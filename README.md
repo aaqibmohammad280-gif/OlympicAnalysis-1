@@ -1,4 +1,7 @@
 # Summer Olympics Data Analysis (1896–2016)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://olympicanalysis-1-yqsdxqtdmedyrr6lummcxg.streamlit.app/)
+
+**Live App:** https://olympicanalysis-1-yqsdxqtdmedyrr6lummcxg.streamlit.app/
 
 An exploratory data analysis (EDA) project analyzing historical Summer Olympic Games data using Python, Pandas, NumPy, Matplotlib, and Seaborn.
 
